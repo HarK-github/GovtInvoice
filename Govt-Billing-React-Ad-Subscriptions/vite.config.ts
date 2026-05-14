@@ -12,4 +12,7 @@ export default defineConfig({
     commonjs(),
     VitePWA({ registerType: "autoUpdate" }),
   ],
+  esbuild: {
+    drop: ['console', 'debugger'], // Removes all console.* and debugger statements
+  },
 });
